@@ -1,0 +1,32 @@
+# ── Secrets ───────────────────────────────────────────────────
+.env
+.env.local
+.env.production
+*.secret
+*.key
+
+# ── Backend build ─────────────────────────────────────────────
+backend/target/
+backend/*.jar
+backend/*.war
+
+# ── Frontend deps and build ───────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+
+# ── IDE ────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.classpath
+.project
+.settings/
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/

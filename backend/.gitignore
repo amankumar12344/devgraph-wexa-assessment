@@ -1,0 +1,24 @@
+# ── Secrets & Environment Files ───────────────────────────────
+.env
+.env.local
+.env.production
+*.secret
+
+# ── Maven Build Output ─────────────────────────────────────────
+target/
+*.jar
+*.war
+*.class
+
+# ── IDE Files ─────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
